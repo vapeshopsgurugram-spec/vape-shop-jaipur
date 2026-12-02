@@ -40,9 +40,9 @@ export const siteConfig = {
   primaryColor: "#097883",
   backgroundColor: "#ffffff",
   title:
-    "Vape Shop Jaipur — Authentic Vapes, Pod Kits & Express Delivery in Jaipur",
+    "Vape Shop Jaipur | Vape Store Jaipur — Authentic Vapes & Same-Day Delivery",
   description:
-    "Vape Shop Jaipur offers 100% authentic disposable vapes, refillable pod systems, starter kits, coils, and e-liquids with discreet same-day express delivery across Jaipur.",
+    "Vape Shop Jaipur (Vape Store Jaipur) offers 100% authentic QR-verified disposable vapes, pod kits, coils & e-liquids with 30–60 min discreet Jaipur delivery.",
   ogImagePath: "/opengraph-image",
   serviceAreas: [
     "Malviya Nagar",
