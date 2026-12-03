@@ -207,7 +207,7 @@ async function main() {
     }
   }
 
-  // Verify every URL in sitemap.xml (all pages, products, and 210+ locations)
+  // Verify every URL in sitemap.xml (all 286 pages: HTTP 200, title, description, canonical, H1, indexability, JSON-LD)
   const sitemapLocs = [...sitemapXml.matchAll(/<loc>(.*?)<\/loc>/g)].map(
     (m) => m[1]
   );
@@ -216,6 +216,7 @@ async function main() {
     record("FAIL", "sitemap-urls", "No <loc> URLs found in sitemap.xml");
   } else {
     const brokenSitemapUrls = [];
+    const pageSeoErrors = [];
     const batchSize = 25;
     for (let i = 0; i < sitemapLocs.length; i += batchSize) {
       const batch = sitemapLocs.slice(i, i + batchSize);
@@ -229,7 +230,27 @@ async function main() {
             checkedPaths.set(pathOnly, res.status);
             if (res.status !== 200) {
               brokenSitemapUrls.push(`${pathOnly} (${res.status})`);
+              return;
             }
+            const pageHtml = await res.text();
+            const $p = cheerio.load(pageHtml);
+            const pTitle = $p("title").first().text().trim();
+            const pDesc = $p('meta[name="description"]').attr("content")?.trim() || "";
+            const pCanon = $p('link[rel="canonical"]').attr("href")?.trim() || "";
+            const pRobots = $p('meta[name="robots"]').attr("content")?.trim() || "";
+            const pH1 = $p("h1").length;
+            if (!pTitle || !pDesc || !pCanon || pH1 !== 1 || /noindex/i.test(pRobots)) {
+              pageSeoErrors.push(
+                `${pathOnly} (title:${Boolean(pTitle)}, desc:${Boolean(pDesc)}, canon:${Boolean(pCanon)}, h1:${pH1})`
+              );
+            }
+            $p('script[type="application/ld+json"]').each((_, el) => {
+              try {
+                JSON.parse($p(el).text());
+              } catch {
+                pageSeoErrors.push(`${pathOnly} (invalid JSON-LD)`);
+              }
+            });
           } catch (err) {
             brokenSitemapUrls.push(`${locUrl} (${err.message})`);
           }
@@ -249,6 +270,19 @@ async function main() {
         `Broken sitemap URLs (${brokenSitemapUrls.length}): ${brokenSitemapUrls
           .slice(0, 5)
           .join(", ")}`
+      );
+    }
+    if (pageSeoErrors.length === 0) {
+      record(
+        "PASS",
+        "all-pages-seo-tags",
+        `All ${sitemapLocs.length} pages have valid title, description, canonical, 1 H1, indexable robots & valid JSON-LD`
+      );
+    } else {
+      record(
+        "FAIL",
+        "all-pages-seo-tags",
+        `SEO tag errors (${pageSeoErrors.length}): ${pageSeoErrors.slice(0, 5).join("; ")}`
       );
     }
   }

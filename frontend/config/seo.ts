@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 
-const rawSiteUrl = process.env.NEXT_PUBLIC_SITE_URL?.trim() || "";
+const rawSiteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL?.trim() || "https://www.vapeshopsjaipur.in";
 const normalizedSiteUrl = rawSiteUrl.replace(/\/+$/, "");
 
 export const isProductionSiteUrlConfigured =
@@ -9,10 +10,9 @@ export const isProductionSiteUrlConfigured =
   );
 
 /**
- * Resolved base URL for metadataBase and local development.
- * Production builds should set NEXT_PUBLIC_SITE_URL to the verified HTTPS domain.
+ * Resolved base URL for metadataBase, canonicals, robots.txt, sitemap.xml, and JSON-LD.
  */
-export const siteUrl = normalizedSiteUrl || "http://localhost:3000";
+export const siteUrl = normalizedSiteUrl;
 
 export const whatsappNumber =
   process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "";
