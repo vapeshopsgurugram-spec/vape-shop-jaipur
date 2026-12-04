@@ -65,6 +65,11 @@ export const homeMetadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: siteConfig.title,
   description: siteConfig.description,
+  icons: {
+    icon: "/brand-icon.jpg",
+    shortcut: "/brand-icon.jpg",
+    apple: "/brand-icon.jpg",
+  },
   alternates: {
     canonical: "/",
   },
