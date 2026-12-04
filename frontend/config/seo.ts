@@ -39,8 +39,7 @@ export const siteConfig = {
   language: "en",
   primaryColor: "#097883",
   backgroundColor: "#ffffff",
-  title:
-    "Vape Shop Jaipur | Vape Store Jaipur — Authentic Vapes & Same-Day Delivery",
+  title: "Vape Shop Jaipur | Authentic Vapes & Same-Day Delivery",
   description:
     "Vape Shop Jaipur (Vape Store Jaipur) offers 100% authentic QR-verified disposable vapes, pod kits, coils & e-liquids with 30–60 min discreet Jaipur delivery.",
   ogImagePath: "/opengraph-image",

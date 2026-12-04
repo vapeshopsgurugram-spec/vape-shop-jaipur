@@ -5,7 +5,7 @@ Built the production-ready Next.js App Router website for **Vape Shop Jaipur** (
 
 ## 2. Production Domain & Core Configuration
 - **Production Canonical Origin**: `https://www.vapeshopsjaipur.in` (configured in `config/seo.ts`, `.env.local`, and `.env.example`), with permanent non-`www` (`vapeshopsjaipur.in`) → `https://www.vapeshopsjaipur.in` redirect in `next.config.ts`.
-- **Meta Title**: `Vape Shop Jaipur | Vape Store Jaipur — Authentic Vapes & Same-Day Delivery` (74 chars).
+- **Meta Title**: `Vape Shop Jaipur | Authentic Vapes & Same-Day Delivery` (55 chars).
 - **Meta Description**: `Vape Shop Jaipur (Vape Store Jaipur) offers 100% authentic QR-verified disposable vapes, pod kits, coils & e-liquids with 30–60 min discreet Jaipur delivery.` (157 chars).
 - **Robots & Sitemap**: `/robots.txt` allows crawling and declares `Sitemap: https://www.vapeshopsjaipur.in/sitemap.xml`. `/sitemap.xml` includes **286 canonical URLs** (`/`, `/locations`, `/blog`, `/contact`, 72 `/products/*`, and 210+ `/locations/*`).
 

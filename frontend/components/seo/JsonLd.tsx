@@ -19,6 +19,8 @@ export function JsonLd() {
     "@id": organizationId,
     name: siteConfig.brandName,
     url: siteUrl,
+    logo: `${siteUrl}/brand-icon.jpg`,
+    image: `${siteUrl}/brand-icon.jpg`,
     description: siteConfig.description,
     areaServed: siteConfig.serviceAreas.map((area) => ({
       "@type": "Place",
@@ -42,6 +44,10 @@ export function JsonLd() {
     url: siteUrl,
     name: siteConfig.title,
     description: siteConfig.description,
+    primaryImageOfPage: {
+      "@type": "ImageObject",
+      url: `${siteUrl}/opengraph-image`,
+    },
     isPartOf: { "@id": websiteId },
     about: { "@id": organizationId },
     inLanguage: siteConfig.language,
