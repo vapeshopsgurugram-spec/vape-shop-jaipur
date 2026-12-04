@@ -19,6 +19,7 @@ export function JsonLd() {
     "@id": organizationId,
     name: siteConfig.brandName,
     url: siteUrl,
+    telephone: "+91 74258 95235",
     logo: `${siteUrl}/brand-icon.jpg`,
     image: `${siteUrl}/brand-icon.jpg`,
     description: siteConfig.description,
