@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ExternalLink, MapPin, MessageCircle, Phone } from "lucide-react";
+import { ExternalLink, MapPin, MessageCircle } from "lucide-react";
 import { Header } from "@/components/sections/Header";
 import { Footer } from "@/components/sections/Footer";
 import { ContactSection } from "@/components/sections/ContactSection";
@@ -47,10 +47,10 @@ export default function ContactPage() {
 
             {/* 2 Side-by-Side Cards (Matching Reference Layout in White + #097883) */}
             <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-              {/* Left Card: Call or WhatsApp */}
+              {/* Left Card: WhatsApp */}
               <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-6 sm:p-8">
                 <h2 className="text-lg font-extrabold text-slate-900">
-                  Call or WhatsApp
+                  WhatsApp Support
                 </h2>
                 <p className="mt-2 text-base font-bold text-slate-800">
                   {contactPhone || "Jaipur Express WhatsApp Desk"}
@@ -66,26 +66,6 @@ export default function ContactPage() {
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />
                     <span>Chat on WhatsApp</span>
                   </a>
-
-                  {contactPhone ? (
-                    <a
-                      href={`tel:${contactPhone}`}
-                      className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-[#097883] hover:text-[#097883]"
-                    >
-                      <Phone
-                        className="h-4 w-4 text-[#097883]"
-                        aria-hidden="true"
-                      />
-                      <span>Call now</span>
-                    </a>
-                  ) : (
-                    <a
-                      href="#contact"
-                      className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-2.5 text-sm font-semibold text-slate-800 transition hover:border-[#097883] hover:text-[#097883]"
-                    >
-                      <span>Quick Inquiry Form</span>
-                    </a>
-                  )}
                 </div>
               </div>
 

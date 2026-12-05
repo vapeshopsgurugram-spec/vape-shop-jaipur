@@ -15,11 +15,11 @@ export const isProductionSiteUrlConfigured =
 export const siteUrl = normalizedSiteUrl;
 
 export const whatsappNumber =
-  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "917425895235";
+  process.env.NEXT_PUBLIC_WHATSAPP_NUMBER?.replace(/\D/g, "") || "917419182564";
 
 export const contactEmail = process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "";
 export const contactPhone =
-  process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 74258 95235";
+  process.env.NEXT_PUBLIC_CONTACT_PHONE?.trim() || "+91 74191 82564";
 
 export function getWhatsAppHref(message: string): string {
   const encoded = encodeURIComponent(message);
