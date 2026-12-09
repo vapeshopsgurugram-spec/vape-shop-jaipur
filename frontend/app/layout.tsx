@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import { Geist, Geist_Mono } from "next/font/google";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FloatingWhatsApp } from "@/components/sections/FloatingWhatsApp";
@@ -27,6 +28,11 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <JsonLd />
         {children}
         <FloatingWhatsApp />
+        <Script
+          src="https://analog-mediumvioletred-starling-21.hostingersite.com/embed.js"
+          data-site="vape-shop-jaipur"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );

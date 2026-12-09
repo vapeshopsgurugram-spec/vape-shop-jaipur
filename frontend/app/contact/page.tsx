@@ -53,7 +53,9 @@ export default function ContactPage() {
                   WhatsApp Support
                 </h2>
                 <p className="mt-2 text-base font-bold text-slate-800">
-                  {contactPhone || "Jaipur Express WhatsApp Desk"}
+                  <span data-phone="">
+                    {contactPhone || "Jaipur Express WhatsApp Desk"}
+                  </span>
                 </p>
 
                 <div className="mt-6 flex flex-wrap items-center gap-3">
@@ -61,6 +63,10 @@ export default function ContactPage() {
                     href={getWhatsAppHref(
                       "Hi Vape Shop Jaipur, I would like to place an order or check live stock."
                     )}
+                    data-whatsapp-link=""
+                    data-whatsapp-text="Hi Vape Shop Jaipur, I would like to place an order or check live stock."
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-full bg-[#097883] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#065860]"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />

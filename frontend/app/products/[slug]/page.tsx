@@ -242,6 +242,10 @@ export default async function ProductDetailPage({ params }: ProductPageProps) {
                   href={getWhatsAppHref(
                     `Hi Vape Shop Jaipur, I want to order ${product.name} (${product.price}). Please confirm availability.`
                   )}
+                  data-whatsapp-link=""
+                  data-whatsapp-text={`Hi Vape Shop Jaipur, I want to order ${product.name} (${product.price}). Please confirm availability.`}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="inline-flex flex-1 items-center justify-center gap-2 rounded-xl bg-[#097883] px-6 py-3.5 text-sm font-bold text-white shadow-sm transition hover:bg-[#065860]"
                 >
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />

@@ -175,6 +175,10 @@ export default async function LocationDetailPage({
                     href={getWhatsAppHref(
                       `Hi Vape Shop Jaipur, I want express delivery in ${loc.name} (${loc.pincode}). Please share available stock.`
                     )}
+                    data-whatsapp-link=""
+                    data-whatsapp-text={`Hi Vape Shop Jaipur, I want express delivery in ${loc.name} (${loc.pincode}). Please share available stock.`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center gap-2 rounded-xl bg-[#097883] px-5 py-3 text-sm font-bold text-white shadow-sm transition hover:bg-[#065860]"
                   >
                     <MessageCircle className="h-4 w-4" aria-hidden="true" />

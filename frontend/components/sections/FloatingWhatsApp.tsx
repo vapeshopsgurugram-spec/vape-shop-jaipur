@@ -6,6 +6,10 @@ export function FloatingWhatsApp() {
       href={getWhatsAppHref(
         "Hi Vape Shop Jaipur, I would like to place an order or check live stock."
       )}
+      data-whatsapp-link=""
+      data-whatsapp-text="Hi Vape Shop Jaipur, I would like to place an order or check live stock."
+      target="_blank"
+      rel="noopener noreferrer"
       aria-label="Chat on WhatsApp with Vape Shop Jaipur"
       className="fixed bottom-4 right-4 z-50 inline-flex items-center gap-2 rounded-full bg-[#097883] px-4 py-3 text-xs font-bold text-white shadow-lg ring-2 ring-white transition hover:scale-105 hover:bg-[#065860] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#097883] focus-visible:ring-offset-2 sm:bottom-6 sm:right-6 sm:px-5 sm:py-3.5 sm:text-sm"
     >

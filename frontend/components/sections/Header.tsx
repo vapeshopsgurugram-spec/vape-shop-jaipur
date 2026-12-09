@@ -82,6 +82,10 @@ export function Header() {
             href={getWhatsAppHref(
               "Hi Vape Shop Jaipur, I would like to check product availability and delivery time."
             )}
+            data-whatsapp-link=""
+            data-whatsapp-text="Hi Vape Shop Jaipur, I would like to check product availability and delivery time."
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-xl bg-[#097883] px-4 py-2.5 text-sm font-semibold text-white shadow-sm transition hover:bg-[#065860] focus:outline-none focus-visible:ring-2 focus-visible:ring-[#097883] focus-visible:ring-offset-2"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
@@ -133,6 +137,10 @@ export function Header() {
               href={getWhatsAppHref(
                 "Hi Vape Shop Jaipur, I would like to check product availability."
               )}
+              data-whatsapp-link=""
+              data-whatsapp-text="Hi Vape Shop Jaipur, I would like to check product availability."
+              target="_blank"
+              rel="noopener noreferrer"
               onClick={() => setMobileOpen(false)}
               className="inline-flex items-center justify-center gap-2 rounded-xl bg-[#097883] px-4 py-2.5 text-sm font-semibold text-white"
             >

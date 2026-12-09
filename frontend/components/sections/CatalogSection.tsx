@@ -228,6 +228,10 @@ export function CatalogSection() {
                     href={getWhatsAppHref(
                       `Hi Vape Shop Jaipur, I want to order ${product.name} (${product.price}).`
                     )}
+                    data-whatsapp-link=""
+                    data-whatsapp-text={`Hi Vape Shop Jaipur, I want to order ${product.name} (${product.price}).`}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="inline-flex items-center justify-center gap-1 rounded-lg bg-[#097883] px-2 py-1.5 text-[11px] sm:text-xs font-semibold text-white transition hover:bg-[#065860]"
                   >
                     <MessageCircle className="h-3 w-3" aria-hidden="true" />
