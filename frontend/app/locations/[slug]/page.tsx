@@ -266,6 +266,45 @@ export default async function LocationDetailPage({
           </div>
         </section>
 
+        {/* Local FAQs for this Location */}
+        <section className="border-b border-slate-200 bg-white py-10 sm:py-12">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 className="text-lg font-extrabold text-slate-900 sm:text-xl">
+              Delivery &amp; Authenticity FAQs for {loc.name} ({loc.pincode})
+            </h2>
+            <div className="mt-5 grid grid-cols-1 gap-4 md:grid-cols-3">
+              <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
+                <h3 className="text-sm font-bold text-slate-900">
+                  How fast is delivery in {loc.name}?
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  Same-day express courier dispatch from our {loc.zone} hub
+                  typically reaches {loc.name} ({loc.pincode}) within {loc.eta}.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
+                <h3 className="text-sm font-bold text-slate-900">
+                  Are devices QR-verified before dispatch?
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  Yes. Every disposable vape, pod kit, and e-liquid delivered in{" "}
+                  {loc.name} is factory-sealed with a scannable manufacturer QR
+                  hologram.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-slate-200 bg-slate-50/70 p-5">
+                <h3 className="text-sm font-bold text-slate-900">
+                  Is packaging discreet near {loc.landmarks.split(",")[0]}?
+                </h3>
+                <p className="mt-2 text-xs leading-relaxed text-slate-600">
+                  All parcels across {loc.name} and {loc.landmarks} arrive in
+                  plain, unbranded, tamper-evident outer packaging.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
         {/* Nearby Jaipur Locations Cross-Links */}
         <section className="bg-white py-10 sm:py-12">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">

@@ -20,8 +20,8 @@ export function JsonLd() {
     name: siteConfig.brandName,
     url: siteUrl,
     telephone: "+91 74258 95235",
-    logo: `${siteUrl}/brand-icon.jpg`,
-    image: `${siteUrl}/brand-icon.jpg`,
+    logo: `${siteUrl}/icon-192.png`,
+    image: `${siteUrl}/opengraph-image`,
     description: siteConfig.description,
     areaServed: siteConfig.serviceAreas.map((area) => ({
       "@type": "Place",

@@ -67,9 +67,13 @@ export const homeMetadata: Metadata = {
   title: siteConfig.title,
   description: siteConfig.description,
   icons: {
-    icon: "/brand-icon.jpg",
-    shortcut: "/brand-icon.jpg",
-    apple: "/brand-icon.jpg",
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon-48.png", type: "image/png", sizes: "48x48" },
+      { url: "/icon-192.png", type: "image/png", sizes: "192x192" },
+    ],
+    shortcut: ["/favicon.ico"],
+    apple: [{ url: "/icon-192.png", sizes: "192x192", type: "image/png" }],
   },
   alternates: {
     canonical: "/",
